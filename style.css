@@ -1,0 +1,118 @@
+body{
+    background-image: url(assets/final-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: DynaPuff;
+    color: black;
+    z-index:0;
+    object-fit: cover;
+    overflow: hidden;
+    width: 100%;
+}
+.header{
+    margin-left: 60px;
+    margin-top: 40px;
+}
+.cover-div{
+    position: relative;
+    height: 50%;
+}
+.vinyl{
+    width: 50%;
+    z-index: 5;
+    display: flex;
+    margin-left: 40%; 
+    transition: transform 0.4s ease;
+}
+.vinyl:hover {
+    transform: translateX(30px);
+}
+.cover{
+    margin-top: 10px;
+    margin-left:20%;
+    margin-right:155px;;
+    width: 45%;
+    border-radius: 20px;
+    z-index: 10;
+    position: absolute;
+}
+.details{
+    display:flex;
+    justify-content: space-around;
+    font-size: 20px;
+    margin-left:20px;
+}
+/* .singer{
+    margin-right: 130px;
+} */
+.slider{
+    background: none;
+    margin-left: 55px;
+    width: 60%;
+    margin-top: 15px;
+    accent-color: rgb(255, 255, 145);
+    outline: none;
+}
+
+.timing{
+    display: flex;
+}
+.timestamps{
+    margin-left: 10px;
+    margin-top: 12px;
+}
+#play-pause-panel{
+    display: flex;
+    justify-content: space-evenly;
+}
+#play-pause-panel button{
+    outline:none;
+}
+#prev-btn, #next-btn{
+    background: none;
+    width: 45px;
+    height: 40px;
+    border: none;
+    margin-top:10px;
+}
+.move-left, .move-right{
+    image-rendering: crisp-edges;
+    object-fit: cover;
+    width:  55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+.move-left:hover{
+    transform: scale(1.6);
+}
+.move-right:hover{
+    transform: scale(1.6);
+}
+.move-left:active, .move-right:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+}
+.play{
+    font-size: 35px;
+    color:rgb(80, 189, 225);
+    background-image: url(assets/play-btn-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;   
+    border: none;
+    background-color: transparent;
+    width: 60px;
+    height: 65px;
+    padding-left: 8px;
+    padding-bottom: 6px;
+    transition: transform 0.3s ease;
+    outline: none;
+}
+.play:hover{
+    transform: scale(1.6);
+}
+.play:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+}

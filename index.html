@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouTube Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <h2 class="header">Now playing...</h2>
+
+  <div class="cover-div">
+    <img src="cover-page/hypeboy-cover.jpeg" class="cover" id="cover-page-js">
+    <img src="assets/vinyl-removebg-preview.png" class="vinyl">
+  </div>
+
+  <audio src="audio/Hype_boy-Newjeans.mp3" id="player"></audio>
+  <div class="details">
+    <div id="song-title" class="title">Hype boy</div>
+    <div id="artist" class="singer">Newjeans</div>
+  </div>
+  <div class="timing">
+    <input type="range" id="seek-bar" class="slider">
+    <span id="current-time" class="timestamps"></span>
+  </div>
+
+  <div id="play-pause-panel">
+    <button id="prev-btn" onclick="
+     playPause();">
+      <img src="assets/left-fish-btn.png" class="move-left">
+    </button>
+    <button class="play" id="play-btn" onclick="
+     playPause();
+    ">▶</button>
+    <button id="next-btn" onclick="
+     playPause();">
+      <img src="assets/right-fish-btn.png" class="move-right">
+    </button>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
